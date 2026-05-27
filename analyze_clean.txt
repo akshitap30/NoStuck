@@ -1,0 +1,26 @@
+﻿Analyzing NoStuck...                                            
+
+warning - Unused import: 'package:flutter/foundation.dart' - lib\models\goal.dart:1:8 - unused_import
+   info - Unnecessary use of multiple underscores - lib\utils\fade_slide_route.dart:10:28 - unnecessary_underscores
+   info - Unnecessary use of multiple underscores - lib\utils\fade_slide_route.dart:10:32 - unnecessary_underscores
+   info - Unnecessary use of multiple underscores - lib\utils\fade_slide_route.dart:11:46 - unnecessary_underscores
+  error - The name 'MyApp' isn't a class - test\widget_test.dart:16:35 - creation_with_non_type
+
+flutter : 5 issues found. 
+(ran in 3.2s)
+At line:1 char:1
++ flutter analyze 
+--no-fatal-infos 2>&1 | 
+Out-String | Set-Content 
+-Enc ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~
+    + CategoryInfo         
+     : NotSpecified: (5 i  
+  ssues found. (ran in 3   
+ .2s):String) [], Remot    
+eException
+    + FullyQualifiedErrorI 
+   d : NativeCommandError
+ 
+

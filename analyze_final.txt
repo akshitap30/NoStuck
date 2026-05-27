@@ -1,0 +1,24 @@
+﻿Analyzing NoStuck...                                            
+
+   info - Unnecessary use of multiple underscores - lib\utils\fade_slide_route.dart:10:28 - unnecessary_underscores
+   info - Unnecessary use of multiple underscores - lib\utils\fade_slide_route.dart:10:32 - unnecessary_underscores
+   info - Unnecessary use of multiple underscores - lib\utils\fade_slide_route.dart:11:46 - unnecessary_underscores
+
+flutter : 3 issues found. 
+(ran in 4.1s)
+At line:1 char:1
++ flutter analyze 
+--no-fatal-infos 2>&1 | 
+Out-String | Set-Content 
+-Enc ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~
+    + CategoryInfo         
+     : NotSpecified: (3 i  
+  ssues found. (ran in 4   
+ .1s):String) [], Remot    
+eException
+    + FullyQualifiedErrorI 
+   d : NativeCommandError
+ 
+
